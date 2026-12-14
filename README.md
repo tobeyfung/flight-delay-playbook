@@ -15,15 +15,9 @@ A flight-delay playbook that tests booking rules on every 2025 U.S. flight, so c
 - **Rules:** All four booking rules survived tests we wrote down before running them, each designed to kill the rule.
 - **Other factors:** Region, hub size and weather move lateness far less than the hour of day does.
 
----
+![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
 
-## Data Structure Overview
-
-We tested four booking rules on every flight in the [BTS on-time performance data](https://www.transtats.bts.gov/ONTIME/) for 2025, comparing the same airline on the same route at different times of day.
-
-![Process from flight data to kill tests, costs, buffer and other factors](images/data-flow.png)
-
-*Figure 1. How we tested the booking rules, from the flight data to the other-factor checks.*
+*Figure 1. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
 
 ---
 
