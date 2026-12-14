@@ -43,6 +43,10 @@ In May to July, 21.6% of evening flights lose the day (cancelled, diverted or 1+
 
 *Figure 3. Share of flights that lose the day, by month, for evening and morning flights.*
 
+![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
+
+*Figure 4. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
+
 ---
 
 ## Caveats
@@ -51,12 +55,6 @@ In May to July, 21.6% of evening flights lose the day (cancelled, diverted or 1+
 - **Assumed values.** $60 an hour, 4 hours per cancellation, the 3-hour cap and the $200 hotel are assumptions, not data.
 - **Association, not causation.** Matching on route and airline removes route mix, not every possible confounder.
 - **Not in the data.** Fares, missed connections, the value of a meeting, and what happens if many travelers move to mornings.
-
----
-
-![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
-
-*Figure 4. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
 
 ---
 
