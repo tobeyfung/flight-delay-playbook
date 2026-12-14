@@ -43,6 +43,10 @@ In May to July, 21.6% of evening flights lose the day (cancelled, diverted or 1+
 
 *Figure 3. Share of flights that lose the day, by month, for evening and morning flights.*
 
+### 4. Summer evenings need the biggest buffer
+
+A buffer of 15 to 45 minutes covers 9 in 10 early-morning arrivals, while July evenings need 135 minutes.
+
 ![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
 
 *Figure 4. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
