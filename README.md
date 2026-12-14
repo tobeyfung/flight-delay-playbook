@@ -1,8 +1,8 @@
 # Fly Early, Miss Fewer Meetings
 
 A flight-delay playbook that tests booking rules on every 2025 U.S. flight, so companies can cut missed meetings without spending more on travel.
-**Quick read:** [Slides (PDF)](slides/flight-delay-playbook-slides.pdf) · [Notebook (PDF)](docs/flight-delay-playbook-notebook.pdf)
 
+[![Slides](https://img.shields.io/badge/Slides-PDF-red?logo=adobeacrobatreader)](slides/flight-delay-playbook-slides.pdf) [![Notebook](https://img.shields.io/badge/Notebook-PDF-blue?logo=jupyter)](docs/flight-delay-playbook-notebook.pdf)
 
 ---
 
