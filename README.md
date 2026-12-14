@@ -15,10 +15,6 @@ A flight-delay playbook that tests booking rules on every 2025 U.S. flight, so c
 - **Rules:** All four booking rules survived tests we wrote down before running them, each designed to kill the rule.
 - **Other factors:** Region, hub size and weather move lateness far less than the hour of day does.
 
-![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
-
-*Figure 1. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
-
 ---
 
 ## Key Insights
@@ -29,7 +25,7 @@ Early flights are late about 9 to 13% of the time. By the early evening it is ab
 
 ![Late rate by scheduled departure hour](images/1_late_rate_by_hour.png)
 
-*Figure 2. Share of flights that landed 15+ minutes late, by scheduled departure hour.*
+*Figure 1. Share of flights that landed 15+ minutes late, by scheduled departure hour.*
 
 ### 2. The evening penalty survives matching
 
@@ -37,7 +33,7 @@ Comparing the same airline on the same route, evening flights are still 19.8 poi
 
 ![Evening minus morning late rate, all flights and matched flights](images/2_matched_gap.png)
 
-*Figure 3. Evening minus morning late rate, for all flights and for the same route and airline.*
+*Figure 2. Evening minus morning late rate, for all flights and for the same route and airline.*
 
 ### 3. Evenings lose the day more often in every month
 
@@ -45,7 +41,7 @@ In May to July, 21.6% of evening flights lose the day (cancelled, diverted or 1+
 
 ![Share of flights that lose the day, by month](images/4_lost_day_by_month.png)
 
-*Figure 4. Share of flights that lose the day, by month, for evening and morning flights.*
+*Figure 3. Share of flights that lose the day, by month, for evening and morning flights.*
 
 ---
 
@@ -55,6 +51,12 @@ In May to July, 21.6% of evening flights lose the day (cancelled, diverted or 1+
 - **Assumed values.** $60 an hour, 4 hours per cancellation, the 3-hour cap and the $200 hotel are assumptions, not data.
 - **Association, not causation.** Matching on route and airline removes route mix, not every possible confounder.
 - **Not in the data.** Fares, missed connections, the value of a meeting, and what happens if many travelers move to mornings.
+
+---
+
+![Policy card: Minutes of buffer that cover 9 in 10 arrivals, by month and departure time](images/5_buffer_card.png)
+
+*Figure 4. Policy card showing the minutes of buffer that cover 9 in 10 arrivals, by month and departure time.*
 
 ---
 
